@@ -1,0 +1,83 @@
+{
+  "confirmed": true,
+  "home": {
+    "players": [
+      {
+        "player": {
+          "id": 227946,
+          "name": "Angus Gunn",
+          "firstName": "Angus",
+          "lastName": "Gunn",
+          "shortName": "A. Gunn",
+          "position": "G",
+          "jerseyNumber": "18",
+          "height": 196,
+          "country": {"alpha2": "SX", "alpha3": "SCO", "name": "Scotland"},
+          "dateOfBirthTimestamp": 822268800,
+          "proposedMarketValueRaw": {"value": 1100000, "currency": "EUR"}
+        },
+        "teamId": 14,
+        "shirtNumber": 1,
+        "position": "G",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 35,
+          "accuratePass": 23,
+          "saves": 5,
+          "savedShotsFromInsideTheBox": 4,
+          "minutesPlayed": 90,
+          "touches": 50,
+          "rating": 8.3,
+          "goalsPrevented": 1.8003,
+          "ratingVersions": {"original": 8.3, "alternative": 7.4}
+        }
+      }
+    ],
+    "supportStaff": [],
+    "formation": "4-2-3-1",
+    "missingPlayers": []
+  },
+  "away": {
+    "players": [
+      {
+        "player": {
+          "id": 868812,
+          "name": "Vinícius Júnior",
+          "shortName": "Vinícius Jr.",
+          "position": "F",
+          "jerseyNumber": "7",
+          "height": 176,
+          "country": {"alpha2": "BR", "alpha3": "BRA", "name": "Brazil"},
+          "dateOfBirthTimestamp": 963360000,
+          "proposedMarketValueRaw": {"value": 146000000, "currency": "EUR"}
+        },
+        "teamId": 2829,
+        "shirtNumber": 7,
+        "position": "F",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 30,
+          "accuratePass": 25,
+          "totalShots": 8,
+          "goals": 2,
+          "expectedGoals": 3.0562,
+          "minutesPlayed": 90,
+          "touches": 55,
+          "rating": 9.3,
+          "ratingVersions": {"original": 9.3, "alternative": 8.8}
+        }
+      },
+      {
+        "player": {"id": 999999, "name": "Bench Player", "position": "F"},
+        "teamId": 99,
+        "shirtNumber": 99,
+        "position": "F",
+        "substitute": true,
+        "statistics": {"totalShots": 0}
+      }
+    ],
+    "supportStaff": [],
+    "formation": "4-3-3",
+    "missingPlayers": []
+  }
+}

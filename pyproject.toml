@@ -1,0 +1,91 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tacoscore"
+version = "0.1.0"
+description = "TacosScore - football analytics from Sofascore. Typed models, DataFrames, and rate-limited API access for analysts."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Md. Tariquzzamana", email = "tariquzzaman01@gmail.com" },
+]
+keywords = ["football", "soccer", "sofascore", "analytics", "sports-data", "xg", "tacoscore", "world-cup"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Typing :: Typed",
+]
+dependencies = [
+    "curl_cffi>=0.6.0",
+    "httpx>=0.24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "pytest-asyncio>=0.21",
+    "ruff>=0.1.0",
+    "mypy>=1.0",
+    "respx>=0.20",
+    "build>=1.0",
+    "twine>=4.0",
+]
+analysis = [
+    "pandas>=2.0",
+    "jupyter>=1.0",
+    "ipykernel>=6.0",
+]
+
+[project.scripts]
+tacoscore = "tacoscore.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Tariq-15/TacosScore"
+Repository = "https://github.com/Tariq-15/TacosScore"
+Issues = "https://github.com/Tariq-15/TacosScore/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tacoscore"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "src/tacoscore",
+    "tests",
+    "README.md",
+    "LICENSE",
+    "TacosScore.png",
+    "pyproject.toml",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra --strict-markers"
+asyncio_mode = "auto"
+
+[tool.ruff]
+target-version = "py39"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "SIM", "RUF"]
+ignore = ["E501"]  # line length handled by formatter
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+warn_return_any = true
+warn_unused_configs = true

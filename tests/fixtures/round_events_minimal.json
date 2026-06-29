@@ -1,0 +1,71 @@
+{
+  "events": [
+    {
+      "id": 15186861,
+      "slug": "scotland-brazil",
+      "customId": "aBscB",
+      "startTimestamp": 1750000000,
+      "status": {
+        "type": "finished",
+        "code": 100,
+        "description": "Ended"
+      },
+      "homeTeam": {
+        "id": 1,
+        "name": "Scotland",
+        "nameCode": "SCO",
+        "slug": "scotland"
+      },
+      "awayTeam": {
+        "id": 2,
+        "name": "Brazil",
+        "nameCode": "BRA",
+        "slug": "brazil"
+      },
+      "homeScore": {"current": 0, "display": 0, "period1": 0, "period2": 0, "normaltime": 0},
+      "awayScore": {"current": 2, "display": 2, "period1": 1, "period2": 1, "normaltime": 2},
+      "winnerCode": 2,
+      "roundInfo": {"round": 6, "name": "Round of 32", "slug": "round-of-32"},
+      "tournament": {"name": "World Cup"},
+      "uniqueTournament": {"id": 16},
+      "season": {"id": 58210, "name": "World Cup 2026", "year": "2026"},
+      "hasXg": true,
+      "hasEventPlayerStatistics": true,
+      "hasEventPlayerHeatMap": true,
+      "hasGlobalHighlights": false
+    },
+    {
+      "id": 15186862,
+      "slug": "canada-south-africa",
+      "customId": "cDseF",
+      "startTimestamp": 1750086400,
+      "status": {
+        "type": "notstarted",
+        "code": 0,
+        "description": "Not started"
+      },
+      "homeTeam": {
+        "id": 3,
+        "name": "Canada",
+        "nameCode": "CAN",
+        "slug": "canada"
+      },
+      "awayTeam": {
+        "id": 4,
+        "name": "South Africa",
+        "nameCode": "RSA",
+        "slug": "south-africa"
+      },
+      "homeScore": {},
+      "awayScore": {},
+      "roundInfo": {"round": 6, "name": "Round of 32", "slug": "round-of-32"},
+      "tournament": {"name": "World Cup"},
+      "uniqueTournament": {"id": 16},
+      "season": {"id": 58210, "name": "World Cup 2026", "year": "2026"},
+      "hasXg": false,
+      "hasEventPlayerStatistics": false,
+      "hasEventPlayerHeatMap": false,
+      "hasGlobalHighlights": false
+    }
+  ]
+}

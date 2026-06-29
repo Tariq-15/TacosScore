@@ -1,0 +1,230 @@
+{
+  "events": [
+    {
+      "eventState": {},
+      "tournament": {
+        "name": "FIFA World Cup, Qualification CAF, Group C",
+        "slug": "fifa-world-cup-qualification-caf-group-c",
+        "category": {
+          "name": "Africa",
+          "slug": "africa",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "priority": 16,
+          "country": {},
+          "id": 1466,
+          "flag": "africa",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "\u0623\u0641\u0631\u064a\u0642\u064a\u0627",
+              "ru": "\u0410\u0444\u0440\u0438\u043a\u0430"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "uniqueTournament": {
+          "name": "World Cup Qual. CAF ",
+          "slug": "world-championship-qual-caf",
+          "primaryColorHex": "#9a1133",
+          "secondaryColorHex": "#c11541",
+          "category": {
+            "name": "Africa",
+            "slug": "africa",
+            "sport": {
+              "name": "Football",
+              "slug": "football",
+              "id": 1
+            },
+            "priority": 16,
+            "country": {},
+            "id": 1466,
+            "flag": "africa",
+            "fieldTranslations": {
+              "nameTranslation": {
+                "ar": "\u0623\u0641\u0631\u064a\u0642\u064a\u0627",
+                "ru": "\u0410\u0444\u0440\u0438\u043a\u0430"
+              },
+              "shortNameTranslation": {}
+            }
+          },
+          "userCount": 93743,
+          "hasPerformanceGraphFeature": false,
+          "country": {},
+          "id": 13,
+          "hasEventPlayerStatistics": false,
+          "displayInverseHomeAwayTeams": false,
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "\u062a\u0635\u0641\u064a\u0627\u062a \u0643\u0623\u0633 \u0627\u0644\u0639\u0627\u0644\u0645 \u0644\u0644\u0627\u062a\u062d\u0627\u062f \u0627\u0644\u0625\u0641\u0631\u064a\u0642\u064a \u0644\u0643\u0631\u0629 \u0627\u0644\u0642\u062f\u0645",
+              "bn": "\u0993\u09af\u09bc\u09be\u09b0\u09cd\u09b2\u09cd\u09a1 \u099a\u09cd\u09af\u09be\u09ae\u09cd\u09aa\u09bf\u09af\u09bc\u09a8\u09b6\u09bf\u09aa \u0995\u09cb\u09af\u09bc\u09be\u09b2. \u09b8\u09bf\u098f\u098f\u09ab",
+              "hi": "\u0935\u0930\u094d\u0932\u094d\u0921 \u091a\u0948\u0902\u092a\u093f\u092f\u0928\u0936\u093f\u092a \u0915\u094d\u0935\u093e\u0932\u0940\u092b\u093f\u0915\u0947\u0936\u0928 \u0938\u0940\u090f\u090f\u092b",
+              "ru": "\u041a\u0432\u0430\u043b\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u044f \u043a \u041a\u0443\u0431\u043a\u0443 \u043c\u0438\u0440\u0430 \u041a\u0410\u0424"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "priority": 594,
+        "isGroup": true,
+        "groupName": "Group C",
+        "groupSign": "C",
+        "isLive": false,
+        "id": 9362,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "\u0643\u0623\u0633 \u0627\u0644\u0639\u0627\u0644\u0645 \u0644\u0643\u0631\u0629 \u0627\u0644\u0642\u062f\u0645\u060c \u062a\u0635\u0641\u064a\u0627\u062a \u0643\u0623\u0633 \u0623\u0641\u0631\u064a\u0642\u064a\u0627\u060c \u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0629 C",
+            "bn": "\u09ab\u09bf\u09ab\u09be \u0993\u09af\u09bc\u09be\u09b0\u09cd\u09b2\u09cd\u09a1\u0995\u09be\u09aa, \u0995\u09cb\u09df\u09be\u09b2\u09bf\u09ab\u09bf\u0995\u09c7\u09b6\u09a8 \u09b8\u09bf\u098f\u098f\u09ab, \u0997\u09cd\u09b0\u09c1\u09aa \u09b8\u09bf",
+            "hi": "\u092b\u0940\u092b\u093e \u0935\u0930\u094d\u0932\u094d\u0921 \u0915\u092a, \u0915\u094d\u0935\u093e\u0932\u0940\u092b\u093f\u0915\u0947\u0936\u0928 \u0938\u0940\u090f\u090f\u092b, \u0917\u094d\u0930\u0941\u092a \u0938\u0940",
+            "ru": "\u041a\u0443\u0431\u043e\u043a \u043c\u0438\u0440\u0430 \u0424\u0418\u0424\u0410, \u043e\u0442\u0431\u043e\u0440\u043e\u0447\u043d\u044b\u0439 \u0442\u0443\u0440 \u041a\u0410\u0424, \u0413\u0440\u0443\u043f\u043f\u0430 C"
+          },
+          "shortNameTranslation": {}
+        },
+        "qualificationOrPreliminary": true
+      },
+      "season": {
+        "name": "FIFA World Cup, Qualification CAF 2025",
+        "year": "2025",
+        "editor": false,
+        "seasonCoverageInfo": {
+          "editorCoverageLevel": 1
+        },
+        "id": 56249
+      },
+      "roundInfo": {
+        "round": 5
+      },
+      "customId": "LUbsIkd",
+      "status": {
+        "code": 100,
+        "description": "Ended",
+        "type": "finished"
+      },
+      "winnerCode": 2,
+      "homeTeam": {
+        "name": "South Africa",
+        "slug": "south-africa",
+        "shortName": "South Africa",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 234831,
+        "nameCode": "RSA",
+        "ranking": 60,
+        "disabled": false,
+        "national": true,
+        "type": 0,
+        "country": {
+          "alpha2": "ZA",
+          "alpha3": "ZAF",
+          "name": "South Africa",
+          "slug": "south-africa"
+        },
+        "id": 4736,
+        "subTeams": [],
+        "teamColors": {
+          "primary": "#ffd800",
+          "secondary": "#008040",
+          "text": "#008040"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "\u062c\u0646\u0648\u0628 \u0623\u0641\u0631\u064a\u0642\u064a\u0627",
+            "bn": "\u09a6\u0995\u09cd\u09b7\u09bf\u09a3 \u0986\u09ab\u09cd\u09b0\u09bf\u0995\u09be",
+            "hi": "\u0938\u093e\u0909\u0925 \u0905\u092b\u094d\u0930\u0940\u0915\u093e",
+            "ru": "\u042e\u0436\u043d\u0430\u044f \u0410\u0444\u0440\u0438\u043a\u0430"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "awayTeam": {
+        "name": "Lesotho",
+        "slug": "lesotho",
+        "shortName": "Lesotho",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 12255,
+        "nameCode": "LES",
+        "ranking": 146,
+        "disabled": false,
+        "national": true,
+        "type": 0,
+        "country": {
+          "alpha2": "LS",
+          "alpha3": "LSO",
+          "name": "Lesotho",
+          "slug": "lesotho"
+        },
+        "id": 8033,
+        "subTeams": [],
+        "teamColors": {
+          "primary": "#0000ff",
+          "secondary": "#008000",
+          "text": "#008000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "\u0644\u064a\u0633\u0648\u062a\u0648",
+            "bn": "\u09b2\u09c7\u09b8\u09cb\u09a5\u09cb",
+            "hi": "\u0932\u0947\u0938\u094b\u0925\u094b",
+            "ru": "\u041b\u0435\u0441\u043e\u0442\u043e"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "homeScore": {
+        "current": 0,
+        "display": 0,
+        "period1": 0,
+        "period2": 0,
+        "normaltime": 0
+      },
+      "awayScore": {
+        "current": 3,
+        "display": 3,
+        "period1": 0,
+        "period2": 3,
+        "normaltime": 3
+      },
+      "time": {
+        "injuryTime1": 1,
+        "injuryTime2": 4,
+        "currentPeriodStartTimestamp": 1742579528
+      },
+      "changes": {
+        "changes": [
+          "homeScore.current",
+          "homeScore.display",
+          "homeScore.period2",
+          "homeScore.normaltime",
+          "awayScore.current",
+          "awayScore.display",
+          "awayScore.period2",
+          "awayScore.normaltime",
+          "time.currentPeriodStart"
+        ],
+        "changeTimestamp": 1760435144
+      },
+      "hasGlobalHighlights": false,
+      "hasEventPlayerStatistics": false,
+      "hasEventPlayerHeatMap": false,
+      "detailId": 1,
+      "crowdsourcingDataDisplayEnabled": false,
+      "id": 12183445,
+      "slug": "lesotho-south-africa",
+      "startTimestamp": 1742572800,
+      "finalResultOnly": false,
+      "feedLocked": true,
+      "isAwarded": true,
+      "isEditor": false
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "statistics": [
+    {
+      "period": "ALL",
+      "groups": [
+        {
+          "groupName": "Match overview",
+          "statisticsItems": [
+            {
+              "name": "Ball possession",
+              "home": "61%",
+              "away": "39%",
+              "homeValue": 61,
+              "awayValue": 39,
+              "renderType": 2,
+              "key": "ballPossession"
+            },
+            {
+              "name": "Expected goals",
+              "home": "1.46",
+              "away": "0.07",
+              "homeValue": 1.46,
+              "awayValue": 0.07,
+              "renderType": 1,
+              "key": "expectedGoals"
+            }
+          ]
+        },
+        {
+          "groupName": "Passes",
+          "statisticsItems": [
+            {
+              "name": "Long balls",
+              "home": "31/48 (65%)",
+              "away": "17/46 (37%)",
+              "homeValue": 31,
+              "awayValue": 17,
+              "homeTotal": 48,
+              "awayTotal": 46,
+              "renderType": 3,
+              "key": "accurateLongBalls"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "period": "1ST",
+      "groups": [
+        {
+          "groupName": "Match overview",
+          "statisticsItems": [
+            {
+              "name": "Ball possession",
+              "homeValue": 57,
+              "awayValue": 43,
+              "key": "ballPossession"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

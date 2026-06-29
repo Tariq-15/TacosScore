@@ -1,0 +1,318 @@
+{
+  "incidents": [
+    {
+      "text": "FT",
+      "homeScore": 0,
+      "awayScore": 1,
+      "isLive": false,
+      "time": 90,
+      "addedTime": 999,
+      "timeSeconds": 5400,
+      "reversedPeriodTime": 1,
+      "reversedPeriodTimeSeconds": 0,
+      "periodTimeSeconds": 2700,
+      "incidentType": "period"
+    },
+    {
+      "homeScore": 0,
+      "awayScore": 1,
+      "player": {
+        "name": "Stephen Eustaquio",
+        "firstName": "Stephen",
+        "lastName": "Eustaquio",
+        "slug": "stephen-eustaquio",
+        "shortName": "S. Eustaquio",
+        "position": "M",
+        "jerseyNumber": "7",
+        "height": 178,
+        "userCount": 2353,
+        "gender": "M",
+        "id": 886223,
+        "marketValueCurrency": "EUR",
+        "dateOfBirthTimestamp": 851126400,
+        "proposedMarketValueRaw": {
+          "value": 6500000,
+          "currency": "EUR"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "\u0633\u062a\u064a\u0641\u0646 \u0623\u0648\u0633\u062a\u0627\u0643\u064a\u0648",
+            "bn": "\u09b8\u09cd\u099f\u09bf\u09ab\u09c7\u09a8 \u0987\u0989\u09b8\u09cd\u09a4\u09be\u0995\u09bf\u0993",
+            "hi": "\u0938\u094d\u091f\u0940\u092b\u0928 \u092f\u0942\u0938\u094d\u091f\u093e\u0915\u093f\u092f\u094b",
+            "ru": "\u0421\u0442\u0435\u0444\u0435\u043d \u042d\u0443\u0448\u0442\u0430\u043a\u0438\u0443"
+          },
+          "shortNameTranslation": {
+            "ar": "\u0633. \u0623\u0648\u0633\u062a\u0627\u0643\u064a\u0648",
+            "bn": "\u098f\u09b8. \u0987\u0989\u09b8\u09cd\u09a4\u09be\u0995\u09bf\u0993",
+            "hi": "\u090f\u0938. \u092f\u0942\u0938\u094d\u091f\u093e\u0915\u093f\u092f\u094b",
+            "ru": "\u0421. \u042d\u0443\u0448\u0442\u0430\u043a\u0438\u0443"
+          }
+        }
+      },
+      "footballPassingNetworkAction": [
+        {
+          "player": {
+            "name": "Stephen Eustaquio",
+            "firstName": "Stephen",
+            "lastName": "Eustaquio",
+            "slug": "stephen-eustaquio",
+            "shortName": "S. Eustaquio",
+            "position": "M",
+            "jerseyNumber": "7",
+            "height": 178,
+            "userCount": 2353,
+            "gender": "M",
+            "id": 886223,
+            "marketValueCurrency": "EUR",
+            "dateOfBirthTimestamp": 851126400,
+            "proposedMarketValueRaw": {
+              "value": 6500000,
+              "currency": "EUR"
+            },
+            "fieldTranslations": {
+              "nameTranslation": {
+                "ar": "\u0633\u062a\u064a\u0641\u0646 \u0623\u0648\u0633\u062a\u0627\u0643\u064a\u0648",
+                "bn": "\u09b8\u09cd\u099f\u09bf\u09ab\u09c7\u09a8 \u0987\u0989\u09b8\u09cd\u09a4\u09be\u0995\u09bf\u0993",
+                "hi": "\u0938\u094d\u091f\u0940\u092b\u0928 \u092f\u0942\u0938\u094d\u091f\u093e\u0915\u093f\u092f\u094b",
+                "ru": "\u0421\u0442\u0435\u0444\u0435\u043d \u042d\u0443\u0448\u0442\u0430\u043a\u0438\u0443"
+              },
+              "shortNameTranslation": {
+                "ar": "\u0633. \u0623\u0648\u0633\u062a\u0627\u0643\u064a\u0648",
+                "bn": "\u098f\u09b8. \u0987\u0989\u09b8\u09cd\u09a4\u09be\u0995\u09bf\u0993",
+                "hi": "\u090f\u0938. \u092f\u0942\u0938\u094d\u091f\u093e\u0915\u093f\u092f\u094b",
+                "ru": "\u0421. \u042d\u0443\u0448\u0442\u0430\u043a\u0438\u0443"
+              }
+            }
+          },
+          "eventType": "goal",
+          "bodyPart": "right-foot",
+          "time": 90,
+          "playerCoordinates": {
+            "x": 18.2,
+            "y": 57.5
+          },
+          "gkCoordinates": {
+            "x": 2.8,
+            "y": 52.2
+          },
+          "goalShotCoordinates": {
+            "x": 0,
+            "y": 45.8
+          },
+          "goalMouthCoordinates": {
+            "x": 27.42,
+            "y": 92.67
+          },
+          "goalkeeper": {
+            "name": "Ronwen Williams",
+            "firstName": "Ronwen",
+            "lastName": "Williams",
+            "slug": "ronwen-williams",
+            "shortName": "R. Williams",
+            "position": "G",
+            "jerseyNumber": "1",
+            "height": 184,
+            "userCount": 3043,
+            "gender": "M",
+            "id": 539792,
+            "marketValueCurrency": "EUR",
+            "dateOfBirthTimestamp": 695952000,
+            "proposedMarketValueRaw": {
+              "value": 825000,
+              "currency": "EUR"
+            },
+            "fieldTranslations": {
+              "nameTranslation": {
+                "ar": "\u0631\u0648\u0646\u0648\u064a\u0646 \u0648\u064a\u0644\u064a\u0627\u0645\u0632",
+                "bn": "\u0989\u0987\u09b2\u09bf\u09af\u09bc\u09be\u09ae\u09b8, \u09b0\u09a8\u0993\u09af\u09bc\u09c7\u09a8",
+                "hi": "\u0935\u093f\u0932\u093f\u092f\u092e\u094d\u0938, \u0930\u094b\u0928\u0935\u0947\u0928",
+                "ru": "\u0420\u043e\u043d\u0432\u0435\u043d \u0423\u0438\u043b\u044c\u044f\u043c\u0441"
+              },
+              "shortNameTranslation": {
+                "ar": "\u0631. \u0648\u064a\u0644\u064a\u0627\u0645\u0632",
+                "bn": "\u0986\u09b0. \u0989\u0987\u09b2\u09bf\u09af\u09bc\u09be\u09ae\u09b8",
+                "hi": "\u0906\u0930. \u0935\u093f\u0932\u093f\u092f\u092e\u094d\u0938",
+                "ru": "\u0420. \u0423\u0438\u043b\u044c\u044f\u043c\u0441"
+              }
+            }
+          },
+          "isHome": false,
+          "goalType": "regular"
+        }
+      ],
+      "id": 353020217,
+      "time": 90,
+      "addedTime": 2,
+      "isHome": false,
+      "incidentClass": "regular",
+      "reversedPeriodTime": 1,
+      "incidentType": "goal"
+    },
+    {
+      "playerIn": {
+        "name": "Tshepang Moremi",
+        "firstName": "",
+        "lastName": "",
+        "slug": "tshepang-moremi",
+        "shortName": "T. Moremi",
+        "position": "M",
+        "jerseyNumber": "11",
+        "height": 169,
+        "userCount": 1647,
+        "gender": "M",
+        "id": 1101745,
+        "marketValueCurrency": "EUR",
+        "dateOfBirthTimestamp": 970444800,
+        "proposedMarketValueRaw": {
+          "value": 1400000,
+          "currency": "EUR"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "\u062a\u0634\u064a\u0628\u0627\u0646\u062c \u0645\u0648\u0631\u064a\u0645\u064a",
+            "ru": "\u0427\u0435\u043f\u0430\u043d\u0433 \u041c\u043e\u0440\u0435\u043c\u0438"
+          },
+          "shortNameTranslation": {
+            "ar": "\u062a. \u0645\u0648\u0631\u064a\u0645\u064a",
+            "ru": "\u0427. \u041c\u043e\u0440\u0435\u043c\u0438"
+          }
+        }
+      },
+      "playerOut": {
+        "name": "Thapelo Maseko",
+        "firstName": "",
+        "lastName": "",
+        "slug": "thapelo-maseko",
+        "shortName": "T. Maseko",
+        "position": "M",
+        "jerseyNumber": "40",
+        "height": 178,
+        "userCount": 1209,
+        "gender": "M",
+        "id": 1179164,
+        "marketValueCurrency": "EUR",
+        "dateOfBirthTimestamp": 1036972800,
+        "proposedMarketValueRaw": {
+          "value": 730000,
+          "currency": "EUR"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "\u062b\u0627\u0628\u064a\u0644\u0648 \u0645\u0627\u0633\u064a\u0643\u0648",
+            "ru": "\u0422\u0445\u0430\u043f\u0435\u043b\u043e \u041c\u0430\u0441\u0435\u043a\u043e"
+          },
+          "shortNameTranslation": {
+            "ar": "\u062b. \u0645\u0627\u0633\u064a\u0643\u0648",
+            "ru": "\u0422. \u041c\u0430\u0441\u0435\u043a\u043e"
+          }
+        }
+      },
+      "id": 126433239,
+      "time": 86,
+      "injury": false,
+      "isHome": true,
+      "incidentClass": "regular",
+      "reversedPeriodTime": 5,
+      "incidentType": "substitution"
+    },
+    {
+      "playerIn": {
+        "name": "Iqraam Rayners",
+        "firstName": "Iqraam",
+        "lastName": "Rayners",
+        "slug": "iqraam-rayners",
+        "shortName": "I. Rayners",
+        "position": "F",
+        "jerseyNumber": "13",
+        "height": 176,
+        "userCount": 1804,
+        "gender": "M",
+        "id": 991024,
+        "marketValueCurrency": "EUR",
+        "dateOfBirthTimestamp": 819331200,
+        "proposedMarketValueRaw": {
+          "value": 2600000,
+          "currency": "EUR"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "\u0625\u0643\u0631\u0627\u0645 \u0631\u0627\u064a\u0646\u0631\u0632",
+            "ru": "\u0418\u043a\u0440\u0430\u0430\u043c \u0420\u0435\u0439\u043d\u0435\u0440\u0441"
+          },
+          "shortNameTranslation": {
+            "ar": "\u0625. \u0631\u0627\u064a\u0646\u0631\u0632",
+            "ru": "\u0418. \u0420\u0435\u0439\u043d\u0435\u0440\u0441"
+          }
+        }
+      },
+      "playerOut": {
+        "name": "Evidence Makgopa",
+        "firstName": "Evidence",
+        "lastName": "Makgopa",
+        "slug": "evidence-makgopa",
+        "shortName": "E. Makgopa",
+        "position": "F",
+        "jerseyNumber": "17",
+        "height": 188,
+        "userCount": 1761,
+        "gender": "M",
+        "id": 1022170,
+        "marketValueCurrency": "EUR",
+        "dateOfBirthTimestamp": 960163200,
+        "proposedMarketValueRaw": {
+          "value": 1500000,
+          "currency": "EUR"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "\u0625\u064a\u0641\u064a\u062f\u0646\u0633 \u0645\u0627\u0643\u062c\u0648\u0628\u0627",
+            "bn": "\u098f\u09ad\u09bf\u09a1\u09c7\u09a8\u09cd\u09b8 \u09ae\u09be\u0995\u0997\u09cb\u09aa\u09be",
+            "hi": "\u090f\u0935\u093f\u0921\u0947\u0902\u0938 \u092e\u0915\u094d\u0917\u094b\u092a\u093e",
+            "ru": "\u042d\u0432\u0438\u0434\u0435\u043d\u0441 \u041c\u0430\u043a\u0433\u043e\u043f\u0430"
+          },
+          "shortNameTranslation": {
+            "ar": "\u0625. \u0645\u0627\u0643\u062c\u0648\u0628\u0627",
+            "bn": "\u0987. \u09ae\u09be\u0995\u0997\u09cb\u09aa\u09be",
+            "hi": "\u0908. \u092e\u0915\u094d\u0917\u094b\u092a\u093e",
+            "ru": "\u042d. \u041c\u0430\u043a\u0433\u043e\u043f\u0430"
+          }
+        }
+      },
+      "id": 126433238,
+      "time": 86,
+      "injury": false,
+      "isHome": true,
+      "incidentClass": "regular",
+      "reversedPeriodTime": 5,
+      "incidentType": "substitution"
+    }
+  ],
+  "home": {
+    "goalkeeperColor": {
+      "primary": "f4c589",
+      "number": "ffffff",
+      "outline": "f4c589",
+      "fancyNumber": "222226"
+    },
+    "playerColor": {
+      "primary": "fdd301",
+      "number": "006600",
+      "outline": "fdd301",
+      "fancyNumber": "222226"
+    }
+  },
+  "away": {
+    "goalkeeperColor": {
+      "primary": "1b3186",
+      "number": "ffffff",
+      "outline": "1b3186",
+      "fancyNumber": "ffffff"
+    },
+    "playerColor": {
+      "primary": "383838",
+      "number": "dddddd",
+      "outline": "383838",
+      "fancyNumber": "ffffff"
+    }
+  }
+}

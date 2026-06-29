@@ -1,0 +1,57 @@
+{
+  "shotmap": [
+    {
+      "id": 7577818,
+      "isHome": false,
+      "shotType": "goal",
+      "goalType": "regular",
+      "situation": "assisted",
+      "playerCoordinates": {"x": 8.1, "y": 51, "z": 0},
+      "bodyPart": "right-foot",
+      "goalMouthLocation": "low-centre",
+      "goalMouthCoordinates": {"x": 0, "y": 49.5, "z": 2.5},
+      "xg": 0.94657838344574,
+      "xgot": 0.99519050121307,
+      "goalkeeper": {"id": 227946, "name": "Angus Gunn"},
+      "player": {"id": 868812, "name": "Vinícius Júnior"},
+      "time": 7,
+      "timeSeconds": 405,
+      "periodTimeSeconds": 405
+    },
+    {
+      "id": 7577997,
+      "isHome": false,
+      "shotType": "save",
+      "situation": "assisted",
+      "playerCoordinates": {"x": 12.6, "y": 42.3, "z": 0},
+      "bodyPart": "right-foot",
+      "goalMouthLocation": "low-right",
+      "goalMouthCoordinates": {"x": 0, "y": 46.8, "z": 0.6},
+      "blockCoordinates": {"x": 7.2, "y": 45.5, "z": 0},
+      "xg": 0.28572005033493,
+      "xgot": 0.74647897481918,
+      "goalkeeper": {"id": 227946, "name": "Angus Gunn"},
+      "player": {"id": 868812, "name": "Vinícius Júnior"},
+      "time": 51,
+      "timeSeconds": 3055,
+      "periodTimeSeconds": 355
+    },
+    {
+      "id": 7577880,
+      "isHome": false,
+      "shotType": "miss",
+      "situation": "fast-break",
+      "playerCoordinates": {"x": 13.2, "y": 67.7, "z": 0},
+      "bodyPart": "right-foot",
+      "goalMouthLocation": "left",
+      "goalMouthCoordinates": {"x": 0, "y": 65.2, "z": 29.2},
+      "xg": 0.056506402790546,
+      "xgot": 0,
+      "goalkeeper": {"id": 227946, "name": "Angus Gunn"},
+      "player": {"id": 868812, "name": "Vinícius Júnior"},
+      "time": 20,
+      "timeSeconds": 1143,
+      "periodTimeSeconds": 1143
+    }
+  ]
+}

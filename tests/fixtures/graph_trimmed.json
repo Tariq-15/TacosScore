@@ -1,0 +1,27 @@
+{
+  "graphPoints": [
+    {
+      "minute": 1,
+      "value": 2
+    },
+    {
+      "minute": 2,
+      "value": 3
+    },
+    {
+      "minute": 3,
+      "value": 3
+    },
+    {
+      "minute": 4,
+      "value": -15
+    },
+    {
+      "minute": 5,
+      "value": -7
+    }
+  ],
+  "periodTime": 45,
+  "overtimeLength": 15,
+  "periodCount": 2
+}

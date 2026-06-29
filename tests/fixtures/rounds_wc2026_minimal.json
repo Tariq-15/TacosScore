@@ -1,0 +1,18 @@
+{
+  "currentRound": {
+    "round": 6,
+    "name": "Round of 32",
+    "slug": "round-of-32"
+  },
+  "rounds": [
+    {"round": 1},
+    {"round": 2},
+    {"round": 3},
+    {"round": 6, "name": "Round of 32", "slug": "round-of-32"},
+    {"round": 5, "name": "Round of 16", "slug": "round-of-16"},
+    {"round": 27, "name": "Quarterfinals", "slug": "quarterfinals"},
+    {"round": 28, "name": "Semifinals", "slug": "semifinals"},
+    {"round": 50, "name": "Match for 3rd place", "slug": "match-for-3rd-place"},
+    {"round": 29, "name": "Final", "slug": "final"}
+  ]
+}

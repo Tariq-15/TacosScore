@@ -1,0 +1,121 @@
+{
+  "standings": [
+    {
+      "id": 139420,
+      "type": "total",
+      "name": "Group A",
+      "rows": [
+        {
+          "team": {
+            "name": "Mexico",
+            "slug": "mexico",
+            "shortName": "Mexico",
+            "gender": "M",
+            "sport": {
+              "name": "Football",
+              "slug": "football",
+              "id": 1
+            },
+            "userCount": 446723,
+            "nameCode": "MEX",
+            "ranking": 14,
+            "disabled": false,
+            "national": true,
+            "type": 0,
+            "country": {
+              "alpha2": "MX",
+              "alpha3": "MEX",
+              "name": "Mexico",
+              "slug": "mexico"
+            },
+            "id": 4781,
+            "teamColors": {
+              "primary": "#1a4d3e",
+              "secondary": "#960000",
+              "text": "#960000"
+            },
+            "fieldTranslations": {
+              "nameTranslation": {
+                "ar": "\u0627\u0644\u0645\u0643\u0633\u064a\u0643",
+                "bn": "\u09ae\u09c7\u0995\u09cd\u09b8\u09bf\u0995\u09cb",
+                "hi": "\u092e\u0947\u0915\u094d\u0938\u093f\u0915\u094b",
+                "ru": "\u041c\u0435\u043a\u0441\u0438\u043a\u0430"
+              },
+              "shortNameTranslation": {}
+            }
+          },
+          "descriptions": [],
+          "promotion": {
+            "text": "Playoffs",
+            "id": 6
+          },
+          "position": 1,
+          "matches": 3,
+          "wins": 3,
+          "scoresFor": 6,
+          "scoresAgainst": 0,
+          "id": 2046351,
+          "losses": 0,
+          "draws": 0,
+          "points": 9,
+          "scoreDiffFormatted": "+6"
+        },
+        {
+          "team": {
+            "name": "South Africa",
+            "slug": "south-africa",
+            "shortName": "South Africa",
+            "gender": "M",
+            "sport": {
+              "name": "Football",
+              "slug": "football",
+              "id": 1
+            },
+            "userCount": 234831,
+            "nameCode": "RSA",
+            "ranking": 60,
+            "disabled": false,
+            "national": true,
+            "type": 0,
+            "country": {
+              "alpha2": "ZA",
+              "alpha3": "ZAF",
+              "name": "South Africa",
+              "slug": "south-africa"
+            },
+            "id": 4736,
+            "teamColors": {
+              "primary": "#ffd800",
+              "secondary": "#008040",
+              "text": "#008040"
+            },
+            "fieldTranslations": {
+              "nameTranslation": {
+                "ar": "\u062c\u0646\u0648\u0628 \u0623\u0641\u0631\u064a\u0642\u064a\u0627",
+                "bn": "\u09a6\u0995\u09cd\u09b7\u09bf\u09a3 \u0986\u09ab\u09cd\u09b0\u09bf\u0995\u09be",
+                "hi": "\u0938\u093e\u0909\u0925 \u0905\u092b\u094d\u0930\u0940\u0915\u093e",
+                "ru": "\u042e\u0436\u043d\u0430\u044f \u0410\u0444\u0440\u0438\u043a\u0430"
+              },
+              "shortNameTranslation": {}
+            }
+          },
+          "descriptions": [],
+          "promotion": {
+            "text": "Playoffs",
+            "id": 6
+          },
+          "position": 2,
+          "matches": 3,
+          "wins": 1,
+          "scoresFor": 2,
+          "scoresAgainst": 3,
+          "id": 2046826,
+          "losses": 1,
+          "draws": 1,
+          "points": 4,
+          "scoreDiffFormatted": "-1"
+        }
+      ]
+    }
+  ]
+}
